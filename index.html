@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7edf0">
+  <title>Chapter 20: Jessica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<audio id="backgroundMusic" loop>
+  <source src="assets/perfect.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle" class="music-toggle" aria-label="Play music">
+  ♫
+</button>
+<body>
+  <main>
+    <section id="riddleScreen" class="riddle-screen">
+      <div class="riddle-card">
+
+        <p class="riddle-subtitle">CLASSIFIED • CASE 001</p>
+
+        <h1 id="riddleTitle">THE UNKNOWN GIRL</h1>
+
+        <div class="riddle-heart">♡</div>
+
+        <p id="riddleProgress" class="riddle-progress">
+          IDENTITY INVESTIGATION — 01 / 03
+        </p>
+
+        <h2 id="riddleCaseTitle">CASE 01 — The Beginning</h2>
+
+        <p id="riddleQuestion" class="riddle-question">
+          Aku bukan nama yang lahir dari satu bahasa saja
+          dalam kesan yang kamu dengar.
+
+          Aku terdiri dari enam huruf.
+
+          Jika huruf-hurufku diacak, susunlah kembali
+          menjadi nama seseorang yang menjadi pusat
+          dari kejutan ini.
+        </p>
+
+        <div id="riddleLetters" class="riddle-letters">
+          S • I • C • J • A • E • S
+        </div>
+
+        <p id="riddleHint" class="riddle-hint">
+          Petunjuk: namaku memiliki huruf yang sama
+          dengan awal kata Journey.
+        </p>
+
+        <input
+          type="text"
+          id="riddleAnswer"
+          placeholder="Enter your answer..."
+          autocomplete="off"
+        >
+        <p id="riddleError" class="riddle-error"></p>
+        <button id="solveRiddleBtn" class="primary-btn">
+          Submit Answer ♡
+        </button>
+
+      </div>
+    </section>
+    <section id="loginScreen" class="login-screen hidden">
+      <div class="login-card">
+        <div class="tiny-flower">✿</div>
+        <p class="eyebrow">A LITTLE PLACE FOR MY PRETTIEST GIRLFRIEND</p>
+        <h1><em>from ur best boyfriend ever.</em></h1>
+        <p class="login-copy">A tiny space to keep the moments we never want to forget.</p>
+        <form id="loginForm">
+          <label for="username">Username</label>
+          <input id="username" autocomplete="username" placeholder="Enter your username" required>
+          <div class="password-riddle">
+          <p class="riddle-subtitle">FINAL SECURITY CHECK</p>
+
+          <h3>THE LAST SECRET ♡</h3>
+
+          <p>
+            Dua dekade telah berlalu sejak dunia pertama kali
+            menyambut seseorang yang istimewa.
+
+            Aku terdiri dari angka dan kata.
+
+            Angkaku adalah hasil dari dua kelompok
+            yang masing-masing berisi sepuluh.
+
+            Kata setelah angkaku adalah satuan waktu
+            yang menandai perjalanan hidup seseorang.
+
+            Gabungkan keduanya untuk menemukan password.
+          </p>
+
+          <span class="password-hint">
+            Hint: Tulis angka terlebih dahulu, lalu satuan waktunya.
+          </span>
+        </div>
+
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+
+        <p class="hint">♡ Hint: Jessica Vania Theola Age Right Now.</p>
+        <p id="loginError" class="error" role="alert"></p>
+
+        <button class="primary-btn" type="submit">
+          Let me in <span>↗</span>
+        </button>
+      </form>
+          <p class="hint">♡ Hint: Jessica Vania Theola Age Right Now.</p>
+          <p id="loginError" class="error" role="alert"></p>
+        </form>
+        <p class="login-foot">made with a big love ♡</p>
+      </div>
+    </section>
+    <section id="welcomeScreen" class="welcome-screen hidden">
+      <div class="floating-hearts" id="floatingHearts"></div>
+      <div class="welcome-content">
+        <p class="welcome-small">A special day for someone special</p>
+
+        <h1>Happy Birthday ♡</h1>
+
+        <h2>Jessica Vania Theola</h2>
+
+        <p>
+          Today is all about you.
+          I hope your day is filled with happiness,
+          beautiful surprises, and endless smiles.
+        </p>
+
+        <p class="welcome-love">You deserve all the beautiful things in life ♡</p>
+
+        <button id="welcomeNextBtn" class="primary-btn">
+          Open Your Surprise ♡
+        </button>
+      </div>
+    </section>
+
+    <!-- BIRTHDAY CAKE SCREEN -->
+    <section id="cakeScreen" class="cake-screen hidden">
+
+      <div class="cake-content">
+        <p class="cake-subtitle">A SPECIAL WISH FOR YOU ♡</p>
+
+        <h1>Make a Wish Sayanggggggg!</h1>
+
+        <p id="cakeInstruction">
+          Before your celebration begins, let's light up your candles.
+        </p>
+
+        <div class="cake-scene">
+
+          <!-- Korek api -->
+          <div id="matchStick" class="match-stick">
+            <div class="match-head"></div>
+            <div class="match-body"></div>
+            <div class="match-flame"></div>
+          </div>
+
+          <!-- Kue -->
+          <div class="cake">
+            <div class="cake-candles">
+
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"></div>
+              </div>
+
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"></div>
+              </div>
+
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"></div>
+              </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-body">
+              <div class="cake-icing"></div>
+              <div class="cake-decoration">♡　✦　♡</div>
+            </div>
+            <div class="cake-bottom"></div>
+          </div>
+
+        </div>
+
+        <button id="lightCandlesBtn" class="primary-btn">
+          Light the Candles ♡
+        </button>
+
+        <button id="blowCandlesBtn" class="primary-btn hidden">
+          Make a Wish & Blow! ✨
+        </button>
+
+        <p class="cake-footer">May all your wishes come true ya sayangkuuu♡</p>
+      </div>
+    </section>
+
+    <section id="memoryScreen" class="memory-screen hidden">
+      <header class="topbar memory-topbar">
+        <a class="brand" href="#"><span>✿</span> little moments</a>
+        <button id="memoryLogoutBtn" class="text-btn">Log out</button>
+      </header>
+      <div class="memory-content">
+        <p class="eyebrow">A Little Gallery of You</p>
+        <h1>Some moments are<br><em>worth keeping.</em></h1>
+        <p class="memory-intro">A few little glimpses of someone who deserves all the happiness in the world. ♡</p>
+        <div class="memory-stage">
+          <div id="memoryPair" class="memory-pair">
+            <figure class="memory-photo"><div class="memory-placeholder">♡<small>Memory 01</small></div><figcaption>little moment no. 01</figcaption></figure>
+            <figure class="memory-photo"><div class="memory-placeholder">✿<small>Memory 02</small></div><figcaption>little moment no. 02</figcaption></figure>
+          </div>
+          <div class="memory-controls">
+            <span id="memoryCounter">01 — 02 / 10</span>
+            <div class="memory-dots" id="memoryDots"><i class="active"></i><i></i><i></i><i></i><i></i></div>
+            <span class="auto-label"><i></i> memories in motion</span>
+          </div>
+        </div>
+        <button id="continueToBoothBtn" class="primary-btn continue-btn">Next ♡<span>↗</span></button>
+      </div>
+      <footer>a little gallery, a lot of feelings <span>♡</span></footer>
+    </section>
+    
+    <!-- BIRTHDAY LETTER SCREEN -->
+    <section id="letterScreen" class="hidden">
+      <div class="letter-content">
+
+        <p class="letter-subtitle">A little something for you</p>
+        <h1>A Letter for You ♡</h1>
+        <p class="letter-description">
+          Someone has something special to tell you...
+        </p>
+
+        <!-- Envelope -->
+        <div class="envelope-wrapper">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+              <span>♡</span>
+              <p>To Jessica</p>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-seal">♡</div>
+          </div>
+        </div>
+
+        <!-- Letter -->
+        <article id="birthdayLetter" class="birthday-letter hidden">
+
+          <p class="letter-date">A little note, written with love</p>
+
+          <h2>Dear Jessica Vania Theola,</h2>
+
+          <p>
+            Happy birthday sayang! ♡
+          </p>
+
+          <p>
+            Today is all about you. A day to celebrate your existence,
+            your smile, your dreams, and all the beautiful things that
+            make you who you are.
+          </p>
+
+          <p>
+            Maybe I don't have a collection of memories with you to put
+            in this little gallery, but I still wanted to make something
+            special for your special day.
+          </p>
+
+          <p>
+            I hope this new chapter brings you endless happiness,
+            unexpected beautiful moments, and the courage to chase
+            everything you've ever dreamed of.
+          </p>
+
+          <p>
+            Never forget that you deserve to be loved, appreciated,
+            and celebrated. Keep shining in your own way.
+          </p>
+
+          <p>
+            I may not be able to give you the whole world, 
+            but I hope I can be part of the little things that make your world happier.
+          </p>
+
+          <p>
+            Here's to more birthdays, more smiles, more stories, and hopefully, 
+            more beautiful memories together.
+          </p>
+
+          <p>
+            Once again, happy birthday, my girl. I'm so lucky to have you. I love you. ♡
+          </p>
+
+          <p class="letter-closing">
+            With love,<br>
+            <span>Someone who love u soo muchhh♡</span>
+          </p>
+
+        </article>
+
+        <button id="letterToBoothBtn" class="primary-btn hidden">
+          Let's Make a Little Memory ↗
+        </button>
+
+      </div>
+    </section>
+
+
+    <section id="boothScreen" class="booth-screen hidden">
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Narnia Photobooth">
+      <span>✿</span> little moments
+    </a>
+    <button id="logoutBtn" class="text-btn">Log out</button>
+  </header>
+
+      <section class="intro">
+        <p class="eyebrow">YOUR OWN LITTLE PHOTO CORNER</p>
+        <h1>Let's make a<br><em>memory.</em></h1>
+        <p>Take four pictures, choose a frame, and save your favourite little moment.</p>
+      </section>
+
+      <div class="workspace">
+        <section class="camera-panel panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">01 / CAMERA</p>
+              <h2>Ready, smile!</h2>
+            </div>
+            <span id="cameraStatus" class="status"><i></i> Camera not started</span>
+          </div>
+          <div class="camera-wrap">
+            <video id="camera" autoplay playsinline muted></video>
+            <div id="cameraPlaceholder" class="camera-placeholder">
+              <span>✿</span>
+              <p>Your camera preview will appear here</p>
+              <small>Allow camera access when your browser asks.</small>
+            </div>
+            <div id="countdown" class="countdown hidden"></div>
+          </div>
+          <div class="camera-actions">
+            <button id="startCameraBtn" class="secondary-btn">Turn on camera</button>
+            <button id="captureBtn" class="primary-btn" disabled>Take photo <span>◎</span></button>
+          </div>
+          <div class="progress-row">
+            <span id="shotCount">0 of 4 photos taken</span>
+            <div class="progress-track"><div id="progressBar"></div></div>
+          </div>
+          <p class="small-note">Tip: take each photo when you're ready. You can retake the latest one.</p>
+        </section>
+
+        <section class="result-panel panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">02 / YOUR SHOTS</p>
+              <h2>Your four moments</h2>
+            </div>
+            <button id="retakeBtn" class="text-btn" disabled>Retake latest ↺</button>
+          </div>
+          <div id="shotGrid" class="shot-grid">
+            <div class="shot-slot"><span>01</span><small>Waiting for a smile</small></div>
+            <div class="shot-slot"><span>02</span><small>Waiting for a smile</small></div>
+            <div class="shot-slot"><span>03</span><small>Waiting for a smile</small></div>
+            <div class="shot-slot"><span>04</span><small>Waiting for a smile</small></div>
+          </div>
+          <div class="frame-section">
+            <div class="frame-heading">
+              <div>
+                <p class="eyebrow">03 / DECORATE</p>
+                <h3>Choose your frame</h3>
+              </div>
+              <span class="frame-help">Your own PNG designs</span>
+            </div>
+            <div class="frame-options">
+              <button class="frame-option active" data-frame="1"><span class="frame-swatch swatch-one">✿</span><b>Frame 01</b></button>
+              <button class="frame-option" data-frame="2"><span class="frame-swatch swatch-two">♡</span><b>Frame 02</b></button>
+              <button class="frame-option" data-frame="3"><span class="frame-swatch swatch-three">✧</span><b>Frame 03</b></button>
+            </div>
+          </div>
+          <div class="finish-actions">
+            <button id="resetBtn" class="secondary-btn">Start over</button>
+            <button id="downloadBtn" class="primary-btn" disabled>Download memory <span>↓</span></button>
+            <button id="finishBtn" class="primary-btn" disabled>Finish ♡</button>
+          </div>
+        </section>
+      </div>
+      <footer>made for the moments worth keeping <span>♡</span></footer>
+    </section>
+
+<section id="finaleScreen" class="finale-screen hidden">
+  <div class="finale-hearts" id="finaleHearts"></div>
+
+  <div class="finale-content">
+    <p class="finale-subtitle">A little something for you ♡</p>
+
+    <h1>Happy Birthday, Jessica Vania Theola!</h1>
+
+    <div class="finale-divider">♡ ✦ ♡</div>
+
+    <p class="finale-message">
+      I hope this little website made you smile.
+      Even from a distance, I hope you know
+      that you deserve all the happiness in the world.
+    </p>
+
+    <h2>Keep shining, birthday girl.</h2>
+
+    <p class="finale-signature">
+      With love, <br />
+      Ilham ♡
+    </p>
+
+    <button id="replayBoothBtn" class="primary-btn">
+      Take Photos Again ♡
+    </button>
+  </div>
+</section>
+  </main>
+  <canvas id="workCanvas" class="hidden"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
