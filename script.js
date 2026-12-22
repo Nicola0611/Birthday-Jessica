@@ -174,9 +174,9 @@ const frameImages = {
   3: new Image()
 };
 
-frameImages[1].src = "assets/frame1.png";
-frameImages[2].src = "assets/frame2.png";
-frameImages[3].src = "assets/frame3.png";
+frameImages[1].src = "assets/Frame1.png";
+frameImages[2].src = "assets/Frame2.png";
+frameImages[3].src = "assets/Frame3.png";
 
 $("loginForm").addEventListener("submit", (event) => {
   event.preventDefault();
